@@ -1,10 +1,16 @@
-💻 Welkom bij de data-driven FDND-GitHub issue component wiki!
+🧠 Welkom bij de data-driven FDND-GitHub issue component wiki!
 
 🧭 Navigeer door deze wiki heen.
+* [💌 Debrief](url)
 * [👀 Analyseren](url)
-* [👀 Analyseren](url)
-* [👀 Analyseren](url)
+* [🎨 Ontwerpen](url)
+* [🔨 Bouwen](url)
+* [✨ Testen](url)
+* [👶 Feedback](url)
 * [👀 Analyseren](url)
 
 🧭 Navigeer door deze repository heen.
-
+* [💻 Code](https://github.com/M4TThys123/SPRINT-12-Proof-of-Concept)
+* [🛑 Issues](https://github.com/M4TThys123/SPRINT-12-Proof-of-Concept/issues)
+* [📕 Project-Board](https://github.com/M4TThys123/SPRINT-12-Proof-of-Concept/projects/1)
+* [🌐 Live Versie](url) 
