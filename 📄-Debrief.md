@@ -1,6 +1,7 @@
 ## Algemene informatie
 
 **Student**: Matthijs Blauw
+
 **Datum**: 15 juni 2022
 **Project**: FDND docs/GitHub component
 **Opdrachtgever**:  FDND, Justus Sturkenboom
