@@ -1,18 +1,14 @@
 ## Algemene informatie
 
 **Student**: Matthijs Blauw
-
 **Datum**: 15 juni 2022
-
 **Project**: FDND docs/GitHub component
-
 **Opdrachtgever**:  FDND, Justus Sturkenboom
-
 **Versie**: 1
 
 ## Contactgegevens
 
-- **Justus Sturkenboom**, [[j.p.sturkenboom@hva.nl](mailto:j.p.sturkenboom@hva.nl)](mailto:j.p.sturkenboom@hva.nl), 0621157954
+- **Justus Sturkenboom**, j.p.sturkenboom@hva.nl, 0621157954
 
 ## Achtergrondinformatie
 
