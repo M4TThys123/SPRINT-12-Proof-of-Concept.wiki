@@ -8,7 +8,7 @@
 
 ## Contactgegevens
 
-- **Justus Sturkenboom**, j.p.sturkenboom@hva.nl, 0621157954
+- **Justus Sturkenboom**: j.p.sturkenboom@hva.nl, 0621157954
 
 ## Achtergrondinformatie
 
