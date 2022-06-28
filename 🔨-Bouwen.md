@@ -1,0 +1,44 @@
+```HTML
+<form id="createGitHubissue" action="/fdnd/docs.fdnd.nl/issues" method="post">
+                    <!-- Title -->
+                    <section class="title">
+                        <input type="text" name="title" id="title" placeholder="Title">
+                    </section>
+        
+                    <!-- Issue -->
+                    <textarea name="issue[body]" id="issue_body" placeholder="Leave a comment" aria-label="Comment body" class="form-control input-contrast comment-form-textarea js-comment-field js-paste-markdown js-task-list-field js-quick-submit js-size-to-fit js-session-resumable js-saved-reply-shortcut-comment-field" dir="auto" style="max-height: 457px; height: 198px;">https://github.com/fdnd/docs/leerresultaten/6-gedragscriteria.md</textarea>
+        
+                    <!-- Submit Button -->
+                    <section class="flex btn-wrapper">
+                        <button type="submit" class="submit btn">Submit new issue</button>
+                    </section>
+                </form>
+```
+
+```JavaScript
+      const url = "https://hookb.in/6Jpom3WKwquLbb031X6E";
+      const formEl = document.querySelector("form");
+      formEl.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const formData = new FormData(formEl);
+        const formDataSerialized = Object.fromEntries(formData);
+        const jsonObject = {
+          ...formDataSerialized,
+          sendToSelf: formDataSerialized.sendToSelf ? true : false,
+        };
+        try {
+          const response = await fetch(url, {
+            method: "POST",
+            body: JSON.stringify(jsonObject),
+            headers: {
+              "Content-Type": "application/json",
+            },
+          });
+          const json = await response.json();
+          console.log(json);
+        } catch (e) {
+          console.error(e);
+          alert("there as an error");
+        }
+      });
+```
