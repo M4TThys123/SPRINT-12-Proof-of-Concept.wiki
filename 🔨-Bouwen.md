@@ -1,5 +1,5 @@
 ```HTML
-<form id="createGitHubissue" action="/fdnd/docs.fdnd.nl/issues" method="post">
+                <form id="createGitHubissue" action="/fdnd/docs.fdnd.nl/issues" method="post">
                     <!-- Title -->
                     <section class="title">
                         <input type="text" name="title" id="title" placeholder="Title">
