@@ -67,3 +67,23 @@ mutation CreateIssue {
 Normaal gebruik je rest bij de interactie met de server en gebruik je restful endpoints and the HTTP, POST, GET, DELETE & UPDATE.
 
 Maar  **GraphQL** geeft je **1 endpoint.** Doormiddel van een **query** kan je bepalen wat voor data je terug krijgt van een endpoint.
+
+![rest](https://github.com/M4TThys123/SPRINT-12-Proof-of-Concept/blob/main/docs/afb/rest.png)
+Bij het callen van de Rest api krijg je extra data me als je een fetch doet. (je moet de api 5x callen voor het eindresultaat, elke keer krijg je alle data terug)
+
+```JavaScript
+query {
+	authors{
+		name
+		books {
+			name
+		}
+	}
+}
+```
+
+![graphql](https://github.com/M4TThys123/SPRINT-12-Proof-of-Concept/blob/main/docs/afb/graphql.png)
+
+Bij graphql stel je een query samen met de exacte data die je nodig hebt, de server gaat die request parsen en dan krijg je exact terug wat je vaagt.
+
+**Geen extra informatie, Alleen waar je naar vraagt**
