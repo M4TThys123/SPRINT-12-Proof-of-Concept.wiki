@@ -48,8 +48,10 @@
       });
 ```
 ### Issue form
+![form](https://github.com/M4TThys123/SPRINT-12-Proof-of-Concept/blob/main/docs/afb/form.png)
 
-### 
+### Endpoint reponse
+![endpoint](/M4TThys123/SPRINT-12-Proof-of-Concept/blob/main/docs/afb/endpioint.png)
 
 
 ## GraphQL Explorer
