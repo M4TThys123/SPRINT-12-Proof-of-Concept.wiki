@@ -13,6 +13,8 @@
                         <button type="submit" class="submit btn">Submit new issue</button>
                     </section>
                 </form>
+
+
 ```
 
 ```JavaScript
@@ -41,4 +43,21 @@
           alert("there as an error");
         }
       });
+```
+
+## GraphQL Explorer
+``` JavaScript
+mutation CreateIssue {
+  createIssue(
+    input: {repositoryId: "MDEwOlJlcG9zaXRvcnkxODc2NzY1MzM", 
+      			title: "", 
+      			body: ""}
+  ) {
+    issue {
+      number
+      title
+      body
+    }
+  }
+}
 ```
