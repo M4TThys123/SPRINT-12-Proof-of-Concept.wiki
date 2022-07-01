@@ -1,21 +1,22 @@
 ## Issue Form
 ```HTML
-                <form id="createGitHubissue" action="/fdnd/docs.fdnd.nl/issues" method="post">
-                    <!-- Title -->
-                    <section class="title">
-                        <input type="text" name="title" id="title" placeholder="Title">
-                    </section>
-        
-                    <!-- Issue -->
-                    <textarea name="issue[body]" id="issue_body" placeholder="Leave a comment" aria-label="Comment body" class="form-control input-contrast comment-form-textarea js-comment-field js-paste-markdown js-task-list-field js-quick-submit js-size-to-fit js-session-resumable js-saved-reply-shortcut-comment-field" dir="auto" style="max-height: 457px; height: 198px;">https://github.com/fdnd/docs/leerresultaten/6-gedragscriteria.md</textarea>
-        
-                    <!-- Submit Button -->
-                    <section class="flex btn-wrapper">
-                        <button type="submit" class="submit btn">Submit new issue</button>
-                    </section>
-                </form>
+<section class="form-container">
+                    <form id="createGitHubissue" action="http://localhost:3000/" method="post">
+                        <!-- Title -->
+                        <section class="title">
+                            <input type="text" name="title" id="title" placeholder="Title">
+                        </section>
 
-
+                        <textarea name="body" id="body" placeholder="Leave a comment" aria-label="Comment body" dir="auto" style="max-height: 457px; height: 198px;"></textarea>
+            
+                        <!-- Submit Button -->
+                        <section class="flex btn-wrapper">
+                            <!-- <button type="submit" class="submit btn">Submit new issue</button> -->
+                        <input type="submit" class="submit btn" value="Submit new issue">
+                            
+                        </section>
+                    </form>
+                </section>
 ```
 
 ## Endpoint via Hookbin
