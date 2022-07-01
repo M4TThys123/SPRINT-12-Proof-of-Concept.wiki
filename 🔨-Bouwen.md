@@ -61,3 +61,9 @@ mutation CreateIssue {
   }
 }
 ```
+
+**GraphQL** is een specifieke manier om de tools te gebruiken die we al hebben, het is een specificatie die gebouwd is rondom HTTP hoe je bronnen krijgt en ontvangt van een server.
+
+Normaal gebruik je rest bij de interactie met de server en gebruik je restful endpoints and the HTTP, POST, GET, DELETE & UPDATE.
+
+Maar  **GraphQL** geeft je **1 endpoint.** Doormiddel van een **query** kan je bepalen wat voor data je terug krijgt van een endpoint.
