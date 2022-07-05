@@ -1,7 +1,7 @@
 🧠 Welkom bij de data-driven FDND-GitHub issue component wiki!
 
 🧭 Navigeer door deze wiki heen.
-* [💌 Debrief](url)
+* [💌 Debrief](https://github.com/M4TThys123/SPRINT-12-Proof-of-Concept/wiki/%F0%9F%93%84-Debrief)
 * [👀 Analyseren](url)
 * [🎨 Ontwerpen](url)
 * [🔨 Bouwen](url)
