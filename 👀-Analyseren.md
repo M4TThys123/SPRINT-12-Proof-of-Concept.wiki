@@ -1,7 +1,6 @@
-Ik ben begonnen door:
+Bij het deze sprint gaan we on focussen op het opzetten van een eerste versie van een online conept. Ik ga een GitHub Issue coponent maken voor op de fdnd.docs website. Hiervoor gaan we gebruik maken van ```@octokit/graphq```, ```dotenv```, ```ejs``` & ```nodemon```. 
 
 Vervolgens heb ik een debrief geschreven en deze heb verstuurd naar mijn werkgever.
-
 [💌 Debrief](https://github.com/M4TThys123/SPRINT-12-Proof-of-Concept/wiki/%F0%9F%93%84-Debrief)
 
 FEEDBACK: ik kreeg een ❤️ terug.
