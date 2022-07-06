@@ -96,3 +96,34 @@ query {
 Bij graphql stel je een query samen met de exacte data die je nodig hebt, de server gaat die request parsen en dan krijg je exact terug wat je vaagt.
 
 **Geen extra informatie, Alleen waar je naar vraagt**
+
+## main.js
+```JavaScript
+require("dotenv").config()
+const { graphql } = require('@octokit/graphql')
+
+const graphqlWithAuth = graphql.defaults({
+    headers: {
+        authorization: 'token ' + process.env.TOKEN
+    }
+})
+
+app.post('/', (request, response) => {
+    console.log('posted!')
+
+    graphqlWithAuth(`mutation CreateIssue {
+        createIssue(input: {
+            repositoryId: "${process.env.REPO}",
+            title: "${request.body.title}", 
+            body: "${request.body.body}"}) {
+                issue {
+                    number
+                    body
+                }
+            }
+    }`).then(data => {
+        console.log(data)
+        response.render('pages/index')
+    })
+})
+```
