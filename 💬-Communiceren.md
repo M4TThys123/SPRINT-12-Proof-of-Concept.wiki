@@ -5,3 +5,4 @@ Op de laatste dag van deze sprint had ik mijn eindpresentatie. Ik heb deze prese
 Naar mijn menig ging het wat houterig. Ik had het gevoel dat ik te snel praten, stotterde, te lange zinnen maakte. Maar ik ben ook erg kritisch over mijzelf.
 
 Ik kreeg namelijk 3 keer aan applaus van het publiek en veel positieve feedback.
+Ook wat leer puntjes, maar dat vind ik just belangrijk.
