@@ -1,9 +1,16 @@
-Na de analyse fase ben ik begonnen met het schetsen van mijn idee. Het doel van deze website was om zoveel mogelijk leuke informatie over mij te tonnen door middel van een protonfolio website. Ik heb veel tekeningen geschets wat bij mij past, denk aan hobby's, werk, muziekstijl, character eigenschappen, etc.
+Na de analyse fase ben ik begonnen met het schetsen van mijn idee. Het doel om snel een ontwerp te maken zodat ik snel kan coderen.
 
-
-## Eerste schets Visitekaartje
+## Eerste schets
 ![1e](https://github.com/M4TThys123/SPRINT-12-Proof-of-Concept/blob/main/docs/afb/IMG_2896.JPG)
+Op deze schets zie je . Ik heb ervoor gekozen om . Ik heb deze ontwerpbeslissing genomen om .
 
+## Tweede schets
 ![2e versie](https://github.com/M4TThys123/SPRINT-12-Proof-of-Concept/blob/main/docs/afb/IMG_2699.JPG)
+Op deze schets zie je . Ik heb ervoor gekozen om . Ik heb deze ontwerpbeslissing genomen om .
 
+## Derde schets
 ![swek](https://github.com/M4TThys123/SPRINT-12-Proof-of-Concept/blob/main/docs/afb/IMG_2895.JPG)
+Op deze schets zie je . Ik heb ervoor gekozen om . Ik heb deze ontwerpbeslissing genomen om .
+## Derde schets
+![swek](https://github.com/M4TThys123/SPRINT-12-Proof-of-Concept/blob/main/docs/afb/IMG_2895.JPG)
+Op deze schets zie je . Ik heb ervoor gekozen om . Ik heb deze ontwerpbeslissing genomen om .
