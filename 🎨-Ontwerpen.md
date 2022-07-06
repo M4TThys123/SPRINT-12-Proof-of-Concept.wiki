@@ -14,7 +14,7 @@ Op deze schets zie je het verschil tussen de grote van section's. Ik heb ervoor 
 
 ## JavaScript code & GraphQL CreateIssue schets
 ![swek](https://github.com/M4TThys123/SPRINT-12-Proof-of-Concept/blob/main/docs/afb/graph1.JPG)
-Op deze schets zie je code die in de ```main.js`` file komt en rechts de mutation query die uitgevoerd wordt. Ik heb deze ontwerpbeslissing genomen om dit te schetsen omdat ik het dan altijd kan opzoeken in mijn schetsboekje, als ik het nodig heb.
+Op deze schets zie je code die in de ```main.js``` file komt en rechts de mutation query die uitgevoerd wordt. Ik heb deze ontwerpbeslissing genomen om dit te schetsen omdat ik het dan altijd kan opzoeken in mijn schetsboekje, als ik het nodig heb.
 
 ## HTML Code schets van het issue fomulier
 ![swek](https://github.com/M4TThys123/SPRINT-12-Proof-of-Concept/blob/main/docs/afb/graph2.JPG)
