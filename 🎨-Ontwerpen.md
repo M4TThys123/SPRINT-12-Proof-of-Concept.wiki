@@ -11,6 +11,11 @@ Op deze schets zie je . Ik heb ervoor gekozen om . Ik heb deze ontwerpbeslissing
 ## Derde schets
 ![swek](https://github.com/M4TThys123/SPRINT-12-Proof-of-Concept/blob/main/docs/afb/IMG_2895.JPG)
 Op deze schets zie je . Ik heb ervoor gekozen om . Ik heb deze ontwerpbeslissing genomen om .
-## Derde schets
-![swek](https://github.com/M4TThys123/SPRINT-12-Proof-of-Concept/blob/main/docs/afb/IMG_2895.JPG)
+
+## JavaScript code & GraphQL CreateIssue schets
+![swek](https://github.com/M4TThys123/SPRINT-12-Proof-of-Concept/blob/main/docs/afb/graph1.JPG)
+Op deze schets zie je . Ik heb ervoor gekozen om . Ik heb deze ontwerpbeslissing genomen om .
+
+## HTML Code schets van het issue fomulier
+![swek](https://github.com/M4TThys123/SPRINT-12-Proof-of-Concept/blob/main/docs/afb/graph2.JPG)
 Op deze schets zie je . Ik heb ervoor gekozen om . Ik heb deze ontwerpbeslissing genomen om .
