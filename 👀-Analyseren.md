@@ -1,7 +1,7 @@
 Ik ben begonnen door:
 
 Vervolgens heb ik een debrief geschreven en deze heb verstuurd naar mijn werkgever.
-* [💌 Debrief](https://github.com/M4TThys123/SPRINT-12-Proof-of-Concept/wiki/%F0%9F%93%84-Debrief)
+[💌 Debrief](https://github.com/M4TThys123/SPRINT-12-Proof-of-Concept/wiki/%F0%9F%93%84-Debrief)
 FEEDBACK: ik kreeg een ❤️ terug.
 
 ### leervragen:
