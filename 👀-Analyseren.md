@@ -27,4 +27,4 @@
     - Formulier om de API te beheren.
 - **Want to have**, but will not happen this sprint, doen we niet maar is het noteren waard
 
-[💌 Debrief](https://github.com/M4TThys123/SPRINT-8-Coding-the-Curbs/wiki/%F0%9F%92%8C-Debriefing)
+[💌 Debrief](https://github.com/M4TThys123/SPRINT-12-Proof-of-Concept/wiki/%F0%9F%93%84-Debrief)
