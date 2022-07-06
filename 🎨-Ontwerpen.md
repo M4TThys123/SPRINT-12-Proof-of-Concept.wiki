@@ -18,4 +18,4 @@ Op deze schets zie je code die in de ```main.js``` file komt en rechts de mutati
 
 ## HTML Code schets van het issue fomulier
 ![swek](https://github.com/M4TThys123/SPRINT-12-Proof-of-Concept/blob/main/docs/afb/graph2.JPG)
-Op deze schets zie je een breadown schets van het HTML formulier. Ik heb ervoor gekozen om deze code te schetsen omdat ik was vergeten hoe deze techniek werkte.
+Op deze schets zie je een breadown schets van het ```HTML formulier```. Ik heb ervoor gekozen om deze code te schetsen omdat ik was vergeten hoe deze techniek werkte.
