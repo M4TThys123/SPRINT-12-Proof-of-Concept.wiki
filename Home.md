@@ -6,7 +6,7 @@
 * [🎨 Ontwerpen](url)
 * [🔨 Bouwen](url)
 * [✨ Testen](url)
-* [👶 Feedback](url)
+* [💬 Communiceren](url)
 * [👀 Analyseren](url)
 
 🧭 Navigeer door deze repository heen.
